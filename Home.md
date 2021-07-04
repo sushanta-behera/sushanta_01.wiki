@@ -1,3 +1,7 @@
+# Table of Content
+[Markdown Use of Calculator app in Mobile](Markdown-Use-of-Calculator-app-in-Mobile)
+
+
 # Markdown Use of Calculator app in Mobile
 
 **How to create Table**
@@ -9,7 +13,8 @@
 |sl.no|name|batch|mark|
 ---|---|---|---
 
-1|skb|67|23
-2|pkb|69|28
+1|skb|67|88
+2|pkb|69|84
+3|ntp|65|82
 
 how to upload image
